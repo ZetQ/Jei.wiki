@@ -1,5 +1,3 @@
-Welcome to the Jei-Wiki!
-
 Jei is a Framework for the Java Programming Language. 
 It overhauls all the basic features of the language, and even some not-so-basic ones.
 
